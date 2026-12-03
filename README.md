@@ -145,6 +145,9 @@ Exploring privacy-preserving machine learning, multimodal medical data and expla
   <a href="https://github.com/Aryabkrish">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
+  
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-826647?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aryabkrish.github.io/)
+
 </p>
 
 
